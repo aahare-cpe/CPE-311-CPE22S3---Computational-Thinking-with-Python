@@ -1,5 +1,6 @@
 # CPE-311-CPE22S3---Computational-Thinking-with-Python
-Compilation of my Hands-on Activities, Assignments, Quizzes, Etc.
+This is for my Compilation of my Hands-on Activities, Assignments, Quizzes, Etc.
+
 
 ![8bit-nintendo](https://github.com/user-attachments/assets/3c4ca256-0d0b-44d9-9a82-7115c930abac)
 
